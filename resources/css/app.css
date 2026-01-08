@@ -1,0 +1,47 @@
+/* Bootstrap CSS */
+@import 'bootstrap/scss/bootstrap';
+
+/* Custom Styles */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #0dcaf0;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Print Styles */
+@media print {
+    @page {
+        margin: 1cm;
+    }
+    
+    nav,
+    .navbar,
+    header,
+    .no-print {
+        display: none !important;
+        visibility: hidden !important;
+    }
+    
+    body {
+        background: white !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    
+    .container-fluid,
+    .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+}
